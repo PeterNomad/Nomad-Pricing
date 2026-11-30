@@ -602,7 +602,7 @@
   {
     "name": "Gweilo UK Lager for small kegs",
     "abv": 0.042,
-    "batch_size_l": 2500,
+    "batch_size_l": 2050,
     "can_size_l": 0.375,
     "proportion_cans": 0.0,
     "proportion_kegs": 1.0,
