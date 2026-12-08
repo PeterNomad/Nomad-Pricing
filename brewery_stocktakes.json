@@ -180,5 +180,18 @@
     "kegs_50l": 0,
     "cases_16": 1,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Gweilo Yuzu Lager__48__2026-12-08__d731cefb",
+    "beer_name": "Gweilo Yuzu Lager",
+    "batch_id": "Gweilo Yuzu Lager__48",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 8,
+    "cases_16": 0,
+    "cases_24": 0
   }
 ]
