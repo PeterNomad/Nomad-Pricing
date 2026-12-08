@@ -245,5 +245,18 @@
     "kegs_50l": 42,
     "cases_16": 26,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Queensie Lager__46A__2026-12-08__32ae4bcf",
+    "beer_name": "Queensie Lager",
+    "batch_id": "Queensie Lager__46A",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 26,
+    "cases_16": 47,
+    "cases_24": 0
   }
 ]
