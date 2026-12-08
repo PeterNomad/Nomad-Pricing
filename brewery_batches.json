@@ -255,5 +255,22 @@
     "kegs_50l": 27,
     "cases_16": 94,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Salem NEIPA__38",
+    "beer_name": "Salem NEIPA",
+    "batch_number": "38",
+    "actual_abv": 0.06,
+    "brew_date": "2026-05-07",
+    "use_by_date": "2027-05-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 26,
+    "cases_16": 91,
+    "cases_24": 0
   }
 ]
