@@ -206,5 +206,18 @@
     "kegs_50l": 4,
     "cases_16": 13,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Monsoon IPA__41__2026-12-08__fb4dfc7a",
+    "beer_name": "Monsoon IPA",
+    "batch_id": "Monsoon IPA__41",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 14,
+    "cases_16": 49,
+    "cases_24": 0
   }
 ]
