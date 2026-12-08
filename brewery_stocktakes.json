@@ -24,5 +24,18 @@
     "kegs_50l": 10,
     "cases_16": 24,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Anton's Amber Vienna Lager__45__2026-12-08__4da20c7a",
+    "beer_name": "Anton's Amber Vienna Lager",
+    "batch_id": "Anton's Amber Vienna Lager__45",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 21,
+    "cases_16": 0,
+    "cases_24": 0
   }
 ]
