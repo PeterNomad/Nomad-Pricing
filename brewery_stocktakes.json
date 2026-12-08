@@ -271,5 +271,18 @@
     "kegs_50l": 11,
     "cases_16": 265,
     "cases_24": 88
+  },
+  {
+    "stocktake_id": "Saint Benedict Czech Pils__13__2026-12-08__57e98921",
+    "beer_name": "Saint Benedict Czech Pils",
+    "batch_id": "Saint Benedict Czech Pils__13",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 0,
+    "cases_16": 23,
+    "cases_24": 0
   }
 ]
