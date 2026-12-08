@@ -141,5 +141,18 @@
     "kegs_50l": 11,
     "cases_16": 19,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Gweilo Banana Sherbet__49__2026-12-08__4ede5ce3",
+    "beer_name": "Gweilo Banana Sherbet",
+    "batch_id": "Gweilo Banana Sherbet__49",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 2,
+    "cases_16": 0,
+    "cases_24": 0
   }
 ]
