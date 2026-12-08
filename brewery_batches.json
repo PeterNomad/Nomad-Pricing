@@ -289,5 +289,22 @@
     "kegs_50l": 9,
     "cases_16": 266,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Surf Mist Hazy__29",
+    "beer_name": "Surf Mist Hazy",
+    "batch_number": "29",
+    "actual_abv": 0.041,
+    "brew_date": "2026-01-22",
+    "use_by_date": "2027-01-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 9,
+    "cases_16": 88,
+    "cases_24": 0
   }
 ]
