@@ -408,39 +408,5 @@
     "kegs_50l": 10,
     "cases_16": 191,
     "cases_24": 0
-  },
-  {
-    "batch_id": "Beachcomber Pale Ale__50",
-    "beer_name": "Beachcomber Pale Ale",
-    "batch_number": "50",
-    "actual_abv": 0.05,
-    "brew_date": "2026-09-16",
-    "use_by_date": "2027-09-01",
-    "can_size_l": 0.375,
-    "notes": "",
-    "archived": false,
-    "kegs_10l": 0,
-    "kegs_20l": 0,
-    "kegs_30l": 0,
-    "kegs_50l": 26,
-    "cases_16": 0,
-    "cases_24": 0
-  },
-  {
-    "batch_id": "Beachcomber Pale Ale__50",
-    "beer_name": "Beachcomber Pale Ale",
-    "batch_number": "50",
-    "actual_abv": 0.05,
-    "brew_date": "2026-09-16",
-    "use_by_date": "2027-09-01",
-    "can_size_l": 0.375,
-    "notes": "",
-    "archived": false,
-    "kegs_10l": 0,
-    "kegs_20l": 0,
-    "kegs_30l": 0,
-    "kegs_50l": 28,
-    "cases_16": 0,
-    "cases_24": 0
   }
 ]
