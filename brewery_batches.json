@@ -374,5 +374,22 @@
     "kegs_50l": 7,
     "cases_16": 194,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Gweilo Rocky Road Stout__40",
+    "beer_name": "Gweilo Rocky Road Stout",
+    "batch_number": "40",
+    "actual_abv": 0.055,
+    "brew_date": "2026-05-12",
+    "use_by_date": "2027-11-01",
+    "can_size_l": 0.44,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 11,
+    "cases_16": 170,
+    "cases_24": 0
   }
 ]
