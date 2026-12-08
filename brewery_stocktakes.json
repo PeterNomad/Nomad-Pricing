@@ -50,5 +50,18 @@
     "kegs_50l": 0,
     "cases_16": 62,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Beachcomber Pale Ale__50__2026-12-08__6ff449f3",
+    "beer_name": "Beachcomber Pale Ale",
+    "batch_id": "Beachcomber Pale Ale__50",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 11,
+    "cases_16": 0,
+    "cases_24": 0
   }
 ]
