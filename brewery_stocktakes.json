@@ -167,5 +167,18 @@
     "kegs_50l": 2,
     "cases_16": 2,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Gweilo Sniko Stout__43__2026-12-08__242817ae",
+    "beer_name": "Gweilo Sniko Stout",
+    "batch_id": "Gweilo Sniko Stout__43",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 0,
+    "cases_16": 1,
+    "cases_24": 0
   }
 ]
