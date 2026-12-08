@@ -258,5 +258,18 @@
     "kegs_50l": 26,
     "cases_16": 47,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Rainbow Sherbet__51__2026-12-08__3444c1cf",
+    "beer_name": "Rainbow Sherbet",
+    "batch_id": "Rainbow Sherbet__51",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 11,
+    "cases_16": 265,
+    "cases_24": 88
   }
 ]
