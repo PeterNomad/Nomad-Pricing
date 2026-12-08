@@ -102,5 +102,18 @@
     "kegs_50l": 15,
     "cases_16": 0,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Espresso Stout__11b__2026-12-08__b24ef78c",
+    "beer_name": "Espresso Stout",
+    "batch_id": "Espresso Stout__11b",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 15,
+    "cases_16": 0,
+    "cases_24": 0
   }
 ]
