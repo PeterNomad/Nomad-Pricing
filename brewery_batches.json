@@ -423,5 +423,22 @@
     "kegs_50l": 16,
     "cases_16": 182,
     "cases_24": 0
+  },
+  {
+    "batch_id": "El Hefe__32",
+    "beer_name": "El Hefe",
+    "batch_number": "32",
+    "actual_abv": 0.048,
+    "brew_date": "2026-11-01",
+    "use_by_date": "2027-11-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 32,
+    "cases_16": 85,
+    "cases_24": 0
   }
 ]
