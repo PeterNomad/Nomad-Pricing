@@ -170,5 +170,22 @@
     "kegs_50l": 30,
     "cases_16": 165,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Monsoon IPA__41",
+    "beer_name": "Monsoon IPA",
+    "batch_number": "41",
+    "actual_abv": 0.064,
+    "brew_date": "2026-06-22",
+    "use_by_date": "2027-06-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 23,
+    "cases_16": 94,
+    "cases_24": 0
   }
 ]
