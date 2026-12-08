@@ -349,5 +349,18 @@
     "kegs_50l": 12,
     "cases_16": 46,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Gweilo Rhubarb Custard__52__2026-12-08__56323d3b",
+    "beer_name": "Gweilo Rhubarb Custard",
+    "batch_id": "Gweilo Rhubarb Custard__52",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 16,
+    "cases_16": 182,
+    "cases_24": 0
   }
 ]
