@@ -362,5 +362,18 @@
     "kegs_50l": 16,
     "cases_16": 182,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Pier 39 WC IPA__33__2026-12-08__0f123a0e",
+    "beer_name": "Pier 39 WC IPA",
+    "batch_id": "Pier 39 WC IPA__33",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 3,
+    "cases_16": 26,
+    "cases_24": 0
   }
 ]
