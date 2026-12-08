@@ -297,5 +297,18 @@
     "kegs_50l": 7,
     "cases_16": 177,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Surf Mist Hazy__29__2026-12-08__d3dd4bf0",
+    "beer_name": "Surf Mist Hazy",
+    "batch_id": "Surf Mist Hazy__29",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 0,
+    "cases_16": 35,
+    "cases_24": 0
   }
 ]
