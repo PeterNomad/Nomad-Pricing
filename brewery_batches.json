@@ -119,5 +119,22 @@
     "kegs_50l": 28,
     "cases_16": 91,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Espresso Stout__11b",
+    "beer_name": "Espresso Stout",
+    "batch_number": "11b",
+    "actual_abv": 0.042,
+    "brew_date": "2025-06-12",
+    "use_by_date": "2026-12-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 32,
+    "cases_16": 113,
+    "cases_24": 0
   }
 ]
