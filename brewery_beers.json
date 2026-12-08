@@ -628,5 +628,20 @@
     "base_margin": 0.37,
     "royalty_pct": 0.001,
     "active": true
+  },
+  {
+    "name": "Gweilo Rhubarb Custard",
+    "abv": 0.047,
+    "batch_size_l": 2000,
+    "can_size_l": 0.44,
+    "proportion_cans": 0.5,
+    "proportion_kegs": 0.5,
+    "cans_per_case": 16,
+    "keg_size_l": 50,
+    "pak_tech": false,
+    "raw_materials": 4227.55,
+    "base_margin": 0.37,
+    "royalty_pct": 0.001,
+    "active": true
   }
 ]
