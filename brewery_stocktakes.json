@@ -219,5 +219,18 @@
     "kegs_50l": 14,
     "cases_16": 49,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Nutcracker Stout__39__2026-12-08__ef2d1ded",
+    "beer_name": "Nutcracker Stout",
+    "batch_id": "Nutcracker Stout__39",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 9,
+    "cases_16": 11,
+    "cases_24": 0
   }
 ]
