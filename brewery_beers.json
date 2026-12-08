@@ -613,5 +613,20 @@
     "base_margin": 0.37,
     "royalty_pct": 0.1,
     "active": true
+  },
+  {
+    "name": "Gweilo Banana Sherbet",
+    "abv": 0.055,
+    "batch_size_l": 2000,
+    "can_size_l": 0.44,
+    "proportion_cans": 0.5,
+    "proportion_kegs": 0.5,
+    "cans_per_case": 16,
+    "keg_size_l": 50,
+    "pak_tech": false,
+    "raw_materials": 3518.41,
+    "base_margin": 0.37,
+    "royalty_pct": 0.001,
+    "active": true
   }
 ]
