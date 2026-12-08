@@ -204,5 +204,22 @@
     "kegs_50l": 15,
     "cases_16": 24,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Pier 39 WC IPA__33",
+    "beer_name": "Pier 39 WC IPA",
+    "batch_number": "33",
+    "actual_abv": 0.067,
+    "brew_date": "2026-03-24",
+    "use_by_date": "2027-04-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 23,
+    "cases_16": 140,
+    "cases_24": 0
   }
 ]
