@@ -154,5 +154,18 @@
     "kegs_50l": 2,
     "cases_16": 0,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Gweilo Rocky Road Stout__40__2026-12-08__bed83471",
+    "beer_name": "Gweilo Rocky Road Stout",
+    "batch_id": "Gweilo Rocky Road Stout__40",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 2,
+    "cases_16": 2,
+    "cases_24": 0
   }
 ]
