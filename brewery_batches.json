@@ -136,5 +136,22 @@
     "kegs_50l": 32,
     "cases_16": 113,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Good Shephard Pilsner__37",
+    "beer_name": "Good Shephard Pilsner",
+    "batch_number": "37",
+    "actual_abv": 0.046,
+    "brew_date": "2026-04-30",
+    "use_by_date": "2026-05-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 34,
+    "cases_16": 71,
+    "cases_24": 0
   }
 ]
