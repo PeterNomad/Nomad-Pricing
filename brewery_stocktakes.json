@@ -193,5 +193,18 @@
     "kegs_50l": 8,
     "cases_16": 0,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Hop Symphony Ale__23A__2026-12-08__b76bcebb",
+    "beer_name": "Hop Symphony Ale",
+    "batch_id": "Hop Symphony Ale__23A",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 4,
+    "cases_16": 13,
+    "cases_24": 0
   }
 ]
