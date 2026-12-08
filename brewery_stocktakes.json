@@ -76,5 +76,18 @@
     "kegs_50l": 12,
     "cases_16": 38,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Endless Summer XPA__22__2026-12-08__4fdd54ee",
+    "beer_name": "Endless Summer XPA",
+    "batch_id": "Endless Summer XPA__22",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 0,
+    "cases_16": 7,
+    "cases_24": 0
   }
 ]
