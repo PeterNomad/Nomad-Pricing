@@ -391,5 +391,22 @@
     "kegs_50l": 11,
     "cases_16": 170,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Gweilo Banana Sherbet__49",
+    "beer_name": "Gweilo Banana Sherbet",
+    "batch_number": "49",
+    "actual_abv": 0.055,
+    "brew_date": "2026-09-07",
+    "use_by_date": "2028-03-01",
+    "can_size_l": 0.44,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 10,
+    "cases_16": 191,
+    "cases_24": 0
   }
 ]
