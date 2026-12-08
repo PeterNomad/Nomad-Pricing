@@ -187,5 +187,22 @@
     "kegs_50l": 23,
     "cases_16": 94,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Nutcracker Stout__39",
+    "beer_name": "Nutcracker Stout",
+    "batch_number": "39",
+    "actual_abv": 0.032,
+    "brew_date": "2026-05-14",
+    "use_by_date": "2027-11-01",
+    "can_size_l": 0.375,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 15,
+    "cases_16": 24,
+    "cases_24": 0
   }
 ]
