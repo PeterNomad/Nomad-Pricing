@@ -425,5 +425,22 @@
     "kegs_50l": 28,
     "cases_16": 0,
     "cases_24": 0
+  },
+  {
+    "batch_id": "Gweilo Rhubarb Custard__52",
+    "beer_name": "Gweilo Rhubarb Custard",
+    "batch_number": "52",
+    "actual_abv": 0.047,
+    "brew_date": "2026-11-08",
+    "use_by_date": "2028-05-01",
+    "can_size_l": 0.44,
+    "notes": "",
+    "archived": false,
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 16,
+    "cases_16": 182,
+    "cases_24": 0
   }
 ]
