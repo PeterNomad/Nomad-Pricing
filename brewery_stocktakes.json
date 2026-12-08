@@ -336,5 +336,18 @@
     "kegs_50l": 14,
     "cases_16": 0,
     "cases_24": 0
+  },
+  {
+    "stocktake_id": "Salem NEIPA__38__2026-12-08__aa11c074",
+    "beer_name": "Salem NEIPA",
+    "batch_id": "Salem NEIPA__38",
+    "stocktake_date": "2026-12-08",
+    "notes": "",
+    "kegs_10l": 0,
+    "kegs_20l": 0,
+    "kegs_30l": 0,
+    "kegs_50l": 12,
+    "cases_16": 46,
+    "cases_24": 0
   }
 ]
